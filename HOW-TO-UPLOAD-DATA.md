@@ -1,4 +1,8 @@
-(https://training.galaxyproject.org/training-material/topics/introduction/tutorials/galaxy-intro-101-everyone/tutorial.html)
+(## HOW CAN ONE UPLOAD DATA?
+
+Data can be imported via links or from the data library
+
+[IMPORTING DATA](https://training.galaxyproject.org/training-material/topics/introduction/tutorials/galaxy-intro-101-everyone/tutorial.html)
 
 After uploading it one can make changes to it such as:
 
